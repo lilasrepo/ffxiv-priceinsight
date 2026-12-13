@@ -19,7 +19,7 @@ internal class Service {
     [PluginService] internal static IAddonLifecycle AddonLifecycle { get; private set; }
 
     internal static void Initialize(IDalamudPluginInterface pluginInterface) {
-        pluginInterface.Create<Service>();
+        pluginInterface.Create<Service>(); TcLoc.Pi = pluginInterface;
     }
 }
 #pragma warning restore 8618

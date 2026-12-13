@@ -1,0 +1,64 @@
+{
+  "_config": {
+    "project": ".",
+    "include": [
+      "ConfigUI.cs",
+      "ItemPriceTooltip.cs"
+    ],
+    "extra_calls": {
+      "TextPayload": {
+        "args": [
+          0
+        ],
+        "kind": "T"
+      }
+    },
+    "hooks": [
+      {
+        "file": "Service.cs",
+        "find": "pluginInterface.Create<Service>();",
+        "replace": "pluginInterface.Create<Service>(); TcLoc.Pi = pluginInterface;"
+      }
+    ]
+  },
+  "strings": {
+    "Tap Alt to refresh prices": "按一下 Alt 重新整理價格",
+    "Prefetch prices for items in inventory": "預先取得背包內物品的價格",
+    "Prefetch prices for all items in inventory, chocobo saddlebag and retainer when logging in.": "登入時預先取得背包、陸行鳥鞍囊及僱員中所有物品的價格。",
+    "Use current world as home world": "將目前所在的 World 視為原始 World",
+    "The current world you're on will be considered your \"home world\".\nUseful if you're datacenter travelling and want to see prices there.": "目前所在的 World 會被視為你的「原始 World」。\n適合在超域傳送時查看當地價格。",
+    "Show cheapest price in:": "顯示最低價格的範圍：",
+    "Region": "地區",
+    "Datacenter": "DC",
+    "Home world": "原始 World",
+    "Show most recent purchase in:": "顯示最近成交的範圍：",
+    "Show sales per day": "顯示每日銷量",
+    "Show the average sales per day based on sales of the last 4 days.": "依最近 4 天的成交紀錄顯示平均每日銷量。",
+    "Show average sale price": "顯示平均成交價",
+    "Show the average sale price based on sales of the last 4 days.": "依最近 4 天的成交紀錄顯示平均成交價。",
+    "Show stack sale price": "顯示整組售價",
+    "Show the price of the hovered stack if sold at the given unit price.": "顯示游標所指的整組物品以該單價售出時的總價。",
+    "Show age of data": "顯示資料時間",
+    "Show when the price info was last refreshed.\nCan be turned off to reduce tooltip bloat.": "顯示價格資訊上次更新的時間。\n可關閉以精簡提示框。",
+    "Show datacenter for foreign worlds": "顯示其他 DC 的 World 所屬 DC",
+    "Show the datacenter for worlds from other datacenters when displaying prices for the entire region.\nCan be turned off to reduce tooltip bloat.": "顯示整個地區的價格時，為其他 DC 的 World 標示所屬 DC。\n可關閉以精簡提示框。",
+    "Always display NQ and HQ prices": "一律顯示 NQ 與 HQ 價格",
+    "Show the prices for both NQ and HQ of an item.\nWhen turned off will only display price for the current quality (use Ctrl to switch between NQ and HQ).": "同時顯示物品 NQ 與 HQ 的價格。\n關閉時只顯示目前品質的價格（按 Ctrl 切換 NQ 與 HQ）。",
+    "Your world is not tracked by Universalis.": "Universalis 未收錄你所在的 World。",
+    "Set a world ID override below to view reference prices from another world.": "請在下方設定 World ID 覆寫，以參考其他 World 的價格。",
+    "Universalis world ID override": "Universalis World ID 覆寫",
+    "Leave this at 0 to use your own home world — Universalis now tracks the TC\ndata centre 陸行鳥: 伊弗利特=4028, 迦樓羅=4029, 利維坦=4030, 鳳凰=4031,\n奧汀=4032, 巴哈姆特=4033, 拉姆=4034, 泰坦=4035.\nSet an override only to read another world's prices as a reference, or if your\nown world ever stops being tracked. Japan examples: Carbuncle=40, Tonberry=68.\nFull list: https://universalis.app/api/v2/worlds": "保持 0 即使用你自己的原始 World。Universalis 現已收錄繁中版\n陸行鳥 DC：伊弗利特=4028、迦樓羅=4029、利維坦=4030、鳳凰=4031、\n奧汀=4032、巴哈姆特=4033、拉姆=4034、泰坦=4035。\n只有要參考其他 World 的價格，或你的 World 不再被收錄時，\n才需要設定覆寫。日本範例：Carbuncle=40、Tonberry=68。\n完整清單：https://universalis.app/api/v2/worlds",
+    "Include all datacenters available via datacenter traveling.": "包含可透過超域傳送前往的所有 DC。",
+    " Failed to obtain marketboard info.\n        The Universalis API is likely experiencing issues.\n        Please be patient or check the Universalis discord.\n        Press alt to retry or check the /xllog.": " 無法取得市場佈告板資訊。\n        Universalis API 可能發生問題。\n        請耐心等候，或查看 Universalis 的 Discord。\n        按 Alt 重試，或查看 /xllog。",
+    " Marketboard info is being obtained..": " 正在取得市場佈告板資訊……",
+    "Marketboard Price:": "市場佈告板價格：",
+    "\n  Cheapest (": "\n  最低價 (",
+    "\n  Home ({0}): ": "\n  原始 World ({0}): ",
+    "Most Recent Purchase:": "最近成交：",
+    "\n  Region (": "\n  地區 (",
+    "\n  Datacenter (": "\n  DC (",
+    "Average sale price ({0}): ": "平均成交價 ({0}): ",
+    "Sales per day ({0}): ": "每日銷量 ({0}): ",
+    "No marketboard info is known for this item.\nTry opening the ingame marketboard.": "此物品沒有市場佈告板資訊。\n請試著打開遊戲內的市場佈告板。"
+  }
+}
