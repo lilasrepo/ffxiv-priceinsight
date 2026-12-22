@@ -17,7 +17,7 @@ public class PriceInsightPlugin : IDalamudPlugin {
 
     private readonly ConfigUI configUi;
 
-    public PriceInsightPlugin(IDalamudPluginInterface pluginInterface) {
+    public PriceInsightPlugin(IDalamudPluginInterface pluginInterface) { TcMenu.Init(pluginInterface);
         Service.Initialize(pluginInterface);
 
         Configuration = Configuration.Get(pluginInterface);

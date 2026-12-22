@@ -1,0 +1,16 @@
+{
+  "project": ".",
+  "hook": {
+    "file": "PriceInsightPlugin.cs",
+    "after": "public PriceInsightPlugin(IDalamudPluginInterface pluginInterface) {",
+    "expr": "pluginInterface"
+  },
+  "Punchline": {
+    "en": "See item marketboard prices on hover!",
+    "zh": "滑鼠移到物品上就能看到市場價格！"
+  },
+  "Description": {
+    "en": "Whenever you mouseover an item, it will show you the NQ/HQ marketboard prices at the bottom as well as the most recent purchase.\nPrices are retrieved from Universalis.app and cached for 90 minutes.\nTo refresh a price you can tap Alt while hovering over an item.\n",
+    "zh": "滑鼠移到物品上時，會在底部顯示 NQ/HQ 的市場佈告板價格與最近一次成交紀錄。\n價格來自 Universalis.app，並快取 90 分鐘。\n要更新價格，請在滑鼠停留於物品上時按一下 Alt。\n"
+  }
+}
