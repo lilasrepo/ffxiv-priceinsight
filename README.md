@@ -1,54 +1,44 @@
-# Price Insight（繁中移植版 · TC13） / Traditional-Chinese Port
+# Price Insight（繁中服移植版）
 
-> 滑鼠移到物品上就看市場板價格！<br>
-> See marketboard prices on hover!
+滑鼠移到物品上時，在說明底部顯示 NQ／HQ 的市場布告板價格與最近一次成交紀錄。
 
-**繁體中文**：這是 **[Price Insight](https://github.com/kouzukii/ffxiv-priceinsight)** 的繁體中文客戶端移植版，對應 **FFXIV 7.20 / yanmucorp Dalamud API13（.NET 9）**。本專案僅做相容性移植，**非官方、非原作維護**；所有原始功能與設計著作權歸原作者 **Kouzukii**。
+這是 [Kouzukii/ffxiv-priceinsight](https://github.com/Kouzukii/ffxiv-priceinsight) 的非官方移植版，供繁體中文版 FFXIV 使用。所有插件的安裝方式和說明請看[插件總覽](https://github.com/lilasrepo/DalamudPlugins#readme)。
 
-**English**: A Traditional-Chinese-client port of **[Price Insight](https://github.com/kouzukii/ffxiv-priceinsight)** targeting **FFXIV 7.20 / yanmucorp Dalamud API13 (.NET 9)**. Compatibility port only — **unofficial and not maintained by the original author**. All original work © **Kouzukii**.
+## 功能
+
+- 價格來自 [Universalis](https://universalis.app/)，會暫存 90 分鐘
+- 滑鼠停在物品上時按一下 Alt，可以立即更新價格
+
+## 安裝
+
+1. 在遊戲內輸入 `/xlsettings`，切到「實驗性功能」分頁。
+2. 在「自訂插件存放庫」貼上下面的網址，按 **+**，再儲存。
+
+   ```
+   https://raw.githubusercontent.com/lilasrepo/DalamudPlugins/main/pluginmaster.json
+   ```
+
+3. 輸入 `/xlplugins`，搜尋 **Price Insight** 並安裝。
+
+## 使用方式
+
+安裝後把滑鼠移到物品上就會顯示。輸入 `/priceinsight` 可以調整顯示內容。
+
+| 指令 | 說明 |
+|---|---|
+| `/priceinsight` | 開啟設定 |
+
+## 問題回報
+
+請到 [DalamudPlugins 的 Issues](https://github.com/lilasrepo/DalamudPlugins/issues) 回報，**不要回報給原作者**。
+
+## 原作者與授權
+
+- 原作者：Kouzukii
+- 原始 repo：[Kouzukii/ffxiv-priceinsight](https://github.com/Kouzukii/ffxiv-priceinsight)
+- 授權依原始 repo 為準，著作權屬於原作者。
+- 使用第三方插件可能違反遊戲規範，請自行評估並承擔風險。
 
 ---
 
-## 這是什麼 / About
-
-滑鼠移到任何物品上時，在下方顯示 NQ/HQ 的市場板價格與最近成交紀錄。價格來自 Universalis.app 並快取 90 分鐘；按住 Alt 可立即刷新。
-
-When you hover an item it shows NQ/HQ marketboard prices and the most recent sale at the bottom. Data comes from Universalis.app, cached for 90 minutes; hold Alt to refresh.
-
-## 安裝 / Installation
-
-**繁體中文**
-1. 使用 **XIVTCLauncher** 啟動繁體中文客戶端。
-2. 遊戲內輸入 `/xlsettings` → 切到 **Experimental** 分頁 → **Custom Plugin Repositories（自訂插件庫）**。
-3. 貼上下列網址並按 **+** 儲存：
-   ```
-   https://raw.githubusercontent.com/lilasrepo/DalamudPlugins/main/pluginmaster.json
-   ```
-4. 輸入 `/xlplugins`，搜尋 **Price Insight (TC13)** → 安裝 → 啟用。
-
-**English**
-1. Launch the Traditional-Chinese client with **XIVTCLauncher**.
-2. In-game, type `/xlsettings` → **Experimental** tab → **Custom Plugin Repositories**.
-3. Add this URL and save with **+**:
-   ```
-   https://raw.githubusercontent.com/lilasrepo/DalamudPlugins/main/pluginmaster.json
-   ```
-4. Type `/xlplugins`, search **Price Insight (TC13)** → Install → Enable.
-
-## 對應版本 / Compatibility
-
-| 項目 / Item | 版本 / Version |
-|---|---|
-| 遊戲 / Game | FFXIV 7.20（繁中客戶端 / TC client） |
-| Dalamud | yanmucorp API13（.NET 9） |
-| 移植自上游 / Ported from upstream | v2.11.5.0 |
-
-## 原作與授權 / Credits & License
-
-本專案 fork 自 **[kouzukii/ffxiv-priceinsight](https://github.com/kouzukii/ffxiv-priceinsight)**，授權沿用上游；所有原始功能著作權歸 **Kouzukii**。<br>
-Forked from **[kouzukii/ffxiv-priceinsight](https://github.com/kouzukii/ffxiv-priceinsight)**. License follows upstream; all original work © **Kouzukii**.
-
-## 免責聲明 / Disclaimer
-
-第三方插件，使用風險自負。**移植相關問題請回報到本 repo 的 Issues，請勿打擾上游原作者。**<br>
-Third-party plugin — use at your own risk. **For port-specific issues please open an Issue here; do not contact the upstream author.**
+**English**: Unofficial port of [Kouzukii/ffxiv-priceinsight](https://github.com/Kouzukii/ffxiv-priceinsight) for the Traditional Chinese FFXIV client. All original work belongs to its authors. Please report problems with this port [here](https://github.com/lilasrepo/DalamudPlugins/issues), not to the original authors.
