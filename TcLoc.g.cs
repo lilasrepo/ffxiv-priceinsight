@@ -13,7 +13,7 @@ internal static class TcLoc
     {
         get
         {
-            try { return Pi?.UiLanguage == "tw"; }
+            try { return Pi?.UiLanguage is "tw" or "zh"; }
             catch { return false; }
         }
     }
